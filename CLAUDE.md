@@ -1,5 +1,10 @@
 # CLAUDE.md
 
+## ⛔ Lukket (2026-12-01): samlingen CRM → EventDay → MY
+Instruktørhåndbogen (guides, videoer, fejlsøgning, scorekort, filer, gear) ligger nu i **MY → HÅNDBOG** (`my.eventday.dk/?app=guide`). Gear ude af drift + vedligehold ligger i **EventDay → Produktion → Gear-service**. Kilden til edge functions `zapier-jobs`, `ccc-admin-create-user` og `ccc-admin-reset-password` er flyttet til eventday-repoet (`supabase/functions/`) — ret dem DÉR.
+Netlify sender alle gamle links videre (302-regler øverst i `netlify.toml`, før SPA-reglen) —
+rul tilbage ved at fjerne dem. Repoet arkiveres (ikke slettes) — se EventDay-PR #72 for detaljer.
+
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
 ## Opgaver: lav dem alle — ingen tavse udeladelser (brugerinstruks 2026-10-04, gælder ALLE Thomas' repoer)
