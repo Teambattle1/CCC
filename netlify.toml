@@ -5,6 +5,29 @@
 [build.environment]
   NODE_VERSION = "20"
 
+# ─────────────────────────────────────────────────────────────────────────────
+# CREW er lukket (2026-12-01): instruktørhåndbogen ligger i MY (HÅNDBOG), gear
+# ude af drift/vedligehold i EventDay → Produktion → Gear-service.
+# Gamle links sendes videre (302 = midlertidig, kan rulles tilbage).
+# ─────────────────────────────────────────────────────────────────────────────
+[[redirects]]
+  from = "/"
+  to = "https://eventday.dk/admin/produktion/gear"
+  status = 302
+  force = true
+  query = {view = "admin_oos"}
+[[redirects]]
+  from = "/"
+  to = "https://eventday.dk/admin/produktion/gear?fane=vedligehold"
+  status = 302
+  force = true
+  query = {view = "admin_maintenance"}
+[[redirects]]
+  from = "/*"
+  to = "https://my.eventday.dk/?app=guide"
+  status = 302
+  force = true
+
 [[redirects]]
   from = "/*"
   to = "/index.html"
